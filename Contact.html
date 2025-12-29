@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Nepal Tours & Travels</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="Logo" href="Logo.png">
+</head>
+<body>
+    <header>
+        <h1>Regius Tours & Travels</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="Destinations.html">Destinations</a>
+            <a href="Aboutus.html">About Us</a>
+            <a href="Contact.html">Contact</a>
+        </nav>
+        <li class="dropdown">
+            <a href="#" class="dropbtn">Profile</a>
+            <ul class="dropdown-content">
+              <li><a href="#">Profile</a></li>
+              <li><a href="#">Log In</a></li>
+              <li><a href="#">Sign In</a></li>
+            </ul>
+          </li>
+    </header>
+
+    <section class="contact-page">
+        <div class="contact-container">
+            <img src="Logo.png" alt="" class="contact-logo" width="500" height="500">
+            <h1>Contact Us</h1>
+            <p>Feel free to reach out with any questions or feedback!</p>
+            
+            <div id="messageBox" class="message-box"></div>
+            
+            <form id="contactForm" novalidate>
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                    <span class="error-message" id="nameError">Please enter your name</span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                    <span class="error-message" id="emailError">Please enter a valid email address</span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Phone (Optional):</label>
+                    <input type="tel" id="phone" name="phone">
+                    <span class="error-message" id="phoneError">Please enter a valid phone number</span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                    <span class="error-message" id="messageError">Please enter your message</span>
+                </div>
+                
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+
+            <div class="contact-info">
+                <h3>Other Ways to Reach Us</h3>
+                <p><strong>Email:</strong> info@nepaltours.com</p>
+                <p><strong>Phone:</strong> +977-1-4567890</p>
+                <p><strong>Address:</strong> Thamel, Kathmandu, Nepal</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2025 Nepal Tours & Travels. All Rights Reserved.
+    </footer>
+</body>
+</html>
